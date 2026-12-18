@@ -18,7 +18,7 @@ Price hypothesis, platform fee schedule (recheck the account's current one), bud
 5. **Run scenarios.** At minimum: low, mid and high conversion, and a refund scenario. Label each input "assumption" or "measured".
 6. **Bound the test:** budget, duration, success criterion. Keep spend inside the approved ceiling.
 7. **Keep unobserved fields blank.** Do not present arithmetic as a quote, forecast or actual performance.
-8. **No ads without authorization.** If channel, budget or payment method is not approved, continue on reversible drafts only.
+8. **No ads without authorization.** If channel, budget or payment method is not approved, continue on reversible drafts only and package the request per [15-zero-spend-and-approval-handoff.md](15-zero-spend-and-approval-handoff.md).
 
 ## Worked example (illustration only, not a quote or forecast)
 Under the then-displayed Gumroad bank-account assumptions of 10% plus $0.50 and 2.9% plus $0.30, a $2.99 sale leaves about $1.80 before refunds and other costs. At an illustrative 2% click-to-purchase conversion, break-even CPC is about $0.036 (1.80 x 0.02). Rates and conversion must be checked again before use.

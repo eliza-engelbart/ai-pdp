@@ -25,6 +25,7 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 
 ## Core rules (apply at every stage)
 
+- **Zero spend first.** Do everything possible without a payment method. Stage paid steps fully, then stop and hand the admin an approval package. See [skills/15-zero-spend-and-approval-handoff.md](skills/15-zero-spend-and-approval-handoff.md).
 - Start with a specific buyer and a narrow problem.
 - Every price, conversion rate and demand claim is a hypothesis until measured.
 - The owner handles sign-in, verification, identity and payout details.
@@ -41,7 +42,7 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 | 2 | Choose the test | [skills/03-choose-the-test.md](skills/03-choose-the-test.md) (use the momentum score and price range) plus [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | One-sentence promise, buyer, deliverables, tentative price, test question | Owner picks or approves the offer |
 | 3 | Build the product | [skills/04-build-the-product.md](skills/04-build-the-product.md) plus [skills/05-articulate-ideas.md](skills/05-articulate-ideas.md) | Editable source, verified PDF, cover, thumbnail, sample | Approval to install software or use a new service |
 | 4 | Model the economics | [skills/06-model-economics.md](skills/06-model-economics.md) plus [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Scorecard, scenarios, bounded test plan | Approval of budget and payment method |
-| 5 | Prepare the offer and launch gate | [skills/07-offer-and-launch-gate.md](skills/07-offer-and-launch-gate.md) | Private draft, direct link, launch checklist | Owner completes identity and payout; owner approves publication |
+| 5 | Prepare the offer, launch gate and approval package | [skills/07-offer-and-launch-gate.md](skills/07-offer-and-launch-gate.md) plus [skills/15-zero-spend-and-approval-handoff.md](skills/15-zero-spend-and-approval-handoff.md) | Private draft, direct link, launch checklist, approval package with runbook | Owner completes identity and payout; owner approves publication |
 | 6 | Test, fulfill, learn | [skills/08-test-fulfill-learn.md](skills/08-test-fulfill-learn.md) plus [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) and [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Test log, scorecard, support queue, revise/stop/scale decision | Approval for public posts, messages, paid traffic |
 | 7 | Walkthrough video (when requested) | [skills/09-script-videos.md](skills/09-script-videos.md) then [skills/10-produce-video.md](skills/10-produce-video.md) | Script, audio, verified video | Approval to share script with a TTS service; approval before sharing the video |
 | 8 | Handoff and repeat | [skills/11-handoff-and-repeat.md](skills/11-handoff-and-repeat.md) | Updated index, summary, single next action | None |
@@ -52,6 +53,7 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 - **Idea is already specific**: still run `02` and `03`. Skip nothing without logging why.
 - **Product is a service** (not a file): in `04`, use the service branch (intake, output template, fact-check, revision template).
 - **Owner only wants a walkthrough of existing products**: start at `09`, but run the inventory step in `11` first.
+- **No payment method or no approval yet** (the default): run stages 0 to 5 fully, then deliver the approval package. Resume at stage 6 only after the admin approves specific items.
 - **Owner asks "is this worth doing?"**: run stages 0 to 2 and 4 with assumptions labeled, then give a recommendation. Do not build or publish.
 - **Any writing, any stage**: load `05` before producing copy, scripts, descriptions or messages.
 - **Resuming a prior run**: open the artifact index and decision log first, recheck dated sources, fees and statuses, then continue at the first stage whose exit check is not met.
@@ -63,7 +65,7 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 - **2:** promise, buyer, deliverables, price, test question written; unknowns listed; hypotheses falsifiable with pre-registered thresholds.
 - **3:** every page checked against source; PDF verified in a viewer; claims fact-checked; sample exists.
 - **4:** all inputs labeled assumption or measured; several scenarios; sensitivity run and top assumptions ranked; measurement plan written; budget bounded.
-- **5:** draft reloaded and verified; launch checklist complete; offer labeled unpublished until owner approves.
+- **5:** draft reloaded and verified; launch checklist complete; offer labeled unpublished until owner approves; approval package complete with paid steps staged and nothing charged.
 - **6:** one test question with a pre-set success criterion; observed numbers only, with intervals; data reconciled; decision logged.
 - **7:** video played end to end after export; audio synced; delivery confirmed if requested.
 - **8:** index current; next action is a single item.

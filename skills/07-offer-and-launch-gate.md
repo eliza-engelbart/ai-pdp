@@ -36,6 +36,9 @@ Verified PDF, cover, thumbnail, sample, price, listing copy (written with [05-ar
 - [ ] Owner approved publication
 - [ ] Status verified after publishing
 
+## Approval package
+End this stage by assembling the approval package per [15-zero-spend-and-approval-handoff.md](15-zero-spend-and-approval-handoff.md).
+
 ## Output
 Private listing draft, direct link, tested file, completed gate checklist.
 

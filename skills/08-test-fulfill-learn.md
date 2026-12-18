@@ -11,7 +11,7 @@ Scorecard, test plan, approved channel and budget.
 
 ## Steps
 1. **Define the test:** one question, one bounded channel, a duration, a budget and a success criterion.
-2. **Check channel rules.** Get permission for any public post or message. Do not start paid traffic without authorization.
+2. **Check channel rules.** Get permission for any public post or message. Do not start paid traffic without authorization; prepare the campaign and submit an approval package ([15-zero-spend-and-approval-handoff.md](15-zero-spend-and-approval-handoff.md)).
 3. **Record** impressions, clicks, orders, refunds, costs and time spent in the scorecard. Leave unobserved numbers blank.
 4. **Compare observed results with the assumptions.** Say where they differ.
 5. **Decide:** revise, stop or scale. Log the evidence and the next action.

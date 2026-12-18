@@ -24,6 +24,7 @@ Product development process for AI to follow, built on the scientific method: fa
 | [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | Falsifiable hypotheses, pre-registered tests, sample sizing |
 | [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Funnel metrics, instrumentation, unit economics, sensitivity |
 | [skills/14-momentum-and-price-range.md](skills/14-momentum-and-price-range.md) | Trends, timeliness, patterns, and a price range with evidence |
+| [skills/15-zero-spend-and-approval-handoff.md](skills/15-zero-spend-and-approval-handoff.md) | Build with no payment method, then hand the admin an approval package |
 
 ---
 
