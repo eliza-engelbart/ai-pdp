@@ -23,6 +23,7 @@ Product development process for AI to follow, built on the scientific method: fa
 | [skills/11-handoff-and-repeat.md](skills/11-handoff-and-repeat.md) | Handoff and starting the next run |
 | [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | Falsifiable hypotheses, pre-registered tests, sample sizing |
 | [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Funnel metrics, instrumentation, unit economics, sensitivity |
+| [skills/14-momentum-and-price-range.md](skills/14-momentum-and-price-range.md) | Trends, timeliness, patterns, and a price range with evidence |
 
 ---
 

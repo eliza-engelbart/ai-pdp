@@ -10,6 +10,7 @@ After the product exists (or the offer card is firm) and before any paid test.
 Price hypothesis, platform fee schedule (recheck the account's current one), budget ceiling.
 
 ## Steps
+0. **Take the price range** (low / likely / high) from [14-momentum-and-price-range.md](14-momentum-and-price-range.md) and model each price point.
 1. **Build a scorecard in Sheets** with columns for: price, platform percentage fee, fixed fee per order, payment processing fees, refund rate, other variable costs, conversion rate, traffic cost, impressions, clicks, orders, net result.
 2. **Recheck the fee schedule** on the platform's official page. Record the date and URL. Fees change.
 3. **Net per order** = price minus percentage fees, minus fixed fees, minus other variable costs.

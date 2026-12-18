@@ -20,7 +20,8 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 4. **Measure properly.** Defined metrics, tagged channels, reconciled data. See [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md).
 5. **Quantify uncertainty.** Report counts and intervals. Zero conversions in n trials only bounds the rate near 3/n.
 6. **Model, then sensitivity-test.** Find the inputs that move the outcome most and test those.
-7. **Kill cheaply.** A refuted hypothesis is a result. Log it and move on.
+7. **Match momentum.** Build into demand that is already moving, inside its timing window, at a price range grounded in observed patterns. See [skills/14-momentum-and-price-range.md](skills/14-momentum-and-price-range.md).
+8. **Kill cheaply.** A refuted hypothesis is a result. Log it and move on.
 
 ## Core rules (apply at every stage)
 
@@ -36,8 +37,8 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 | # | Stage | Skill to load | Output | Owner gate |
 |---|-------|---------------|--------|-----------|
 | 0 | Brief, permissions, workspace | [skills/01-brief-and-workspace.md](skills/01-brief-and-workspace.md) | Brief, permissions list, working folder, artifact index, decision log | Confirm goal, budget, channels, decision rights |
-| 1 | Market research | [skills/02-market-research.md](skills/02-market-research.md) | Dated research log with sources | None for public research |
-| 2 | Choose the test | [skills/03-choose-the-test.md](skills/03-choose-the-test.md) plus [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | One-sentence promise, buyer, deliverables, tentative price, test question | Owner picks or approves the offer |
+| 1 | Market research and momentum | [skills/02-market-research.md](skills/02-market-research.md) plus [skills/14-momentum-and-price-range.md](skills/14-momentum-and-price-range.md) | Dated research log, momentum table, timing window, price range | None for public research |
+| 2 | Choose the test | [skills/03-choose-the-test.md](skills/03-choose-the-test.md) (use the momentum score and price range) plus [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | One-sentence promise, buyer, deliverables, tentative price, test question | Owner picks or approves the offer |
 | 3 | Build the product | [skills/04-build-the-product.md](skills/04-build-the-product.md) plus [skills/05-articulate-ideas.md](skills/05-articulate-ideas.md) | Editable source, verified PDF, cover, thumbnail, sample | Approval to install software or use a new service |
 | 4 | Model the economics | [skills/06-model-economics.md](skills/06-model-economics.md) plus [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Scorecard, scenarios, bounded test plan | Approval of budget and payment method |
 | 5 | Prepare the offer and launch gate | [skills/07-offer-and-launch-gate.md](skills/07-offer-and-launch-gate.md) | Private draft, direct link, launch checklist | Owner completes identity and payout; owner approves publication |
@@ -58,7 +59,7 @@ Product building here is experimentation. Every stage reduces uncertainty at the
 ## Exit checks (summary)
 
 - **0:** brief and permissions recorded; folder, index, log exist.
-- **1:** every comparable has URL, access date, buyer, format, price, scope, evidence type.
+- **1:** every comparable has URL, access date, buyer, format, price, scope, evidence type; trend signals graded; timing window set; price range (low / likely / high) with evidence.
 - **2:** promise, buyer, deliverables, price, test question written; unknowns listed; hypotheses falsifiable with pre-registered thresholds.
 - **3:** every page checked against source; PDF verified in a viewer; claims fact-checked; sample exists.
 - **4:** all inputs labeled assumption or measured; several scenarios; sensitivity run and top assumptions ranked; measurement plan written; budget bounded.
