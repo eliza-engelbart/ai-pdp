@@ -6,6 +6,7 @@ This repo is a product development process for AI to execute.
 2. Given an idea, run the stages in order. Do not leave a stage until its exit check passes.
 3. Load [skills/05-articulate-ideas.md](skills/05-articulate-ideas.md) before writing any copy, script or message.
 4. Stop at owner gates: spending, publishing, outreach, sharing, accepting terms, installing software, sign-in, identity, payout.
-5. Label facts, estimates and hypotheses separately. Never invent results.
+5. Treat every decision as an experiment: falsifiable hypothesis, pre-set threshold, measured result ([skills/12](skills/12-hypotheses-and-experiments.md), [skills/13](skills/13-metrics-and-instrumentation.md)).
+6. Label facts, estimates and hypotheses separately. Never invent results.
 
 `CLAUDE.md` points here.

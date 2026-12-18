@@ -1,6 +1,6 @@
 # ai-pdp
 
-Product development process for AI to follow.
+Product development process for AI to follow, built on the scientific method: falsifiable hypotheses, pre-registered tests, measured results and quantified uncertainty.
 
 **For AI agents:** start with [MASTER.md](MASTER.md). It routes you through each stage and tells you which skill file to load. Point an agent at an idea, and it follows that process.
 
@@ -21,6 +21,8 @@ Product development process for AI to follow.
 | [skills/09-script-videos.md](skills/09-script-videos.md) | Scripting walkthrough videos |
 | [skills/10-produce-video.md](skills/10-produce-video.md) | Narration, recording, verification, delivery |
 | [skills/11-handoff-and-repeat.md](skills/11-handoff-and-repeat.md) | Handoff and starting the next run |
+| [skills/12-hypotheses-and-experiments.md](skills/12-hypotheses-and-experiments.md) | Falsifiable hypotheses, pre-registered tests, sample sizing |
+| [skills/13-metrics-and-instrumentation.md](skills/13-metrics-and-instrumentation.md) | Funnel metrics, instrumentation, unit economics, sensitivity |
 
 ---
 
