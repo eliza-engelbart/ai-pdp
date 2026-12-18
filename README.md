@@ -8,6 +8,7 @@ Product development process for AI to follow.
 
 | File | What it is |
 |------|-----------|
+| [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) | Entry points that send an agent to MASTER.md |
 | [MASTER.md](MASTER.md) | Router: stage map, gates, exit checks |
 | [skills/01-brief-and-workspace.md](skills/01-brief-and-workspace.md) | Brief, permissions, workspace, artifact index, decision log |
 | [skills/02-market-research.md](skills/02-market-research.md) | Researching comparable products in the market |

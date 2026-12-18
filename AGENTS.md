@@ -1,0 +1,11 @@
+# Agent instructions
+
+This repo is a product development process for AI to execute.
+
+1. Read [MASTER.md](MASTER.md) first. It routes every stage to a skill file in [skills/](skills/).
+2. Given an idea, run the stages in order. Do not leave a stage until its exit check passes.
+3. Load [skills/05-articulate-ideas.md](skills/05-articulate-ideas.md) before writing any copy, script or message.
+4. Stop at owner gates: spending, publishing, outreach, sharing, accepting terms, installing software, sign-in, identity, payout.
+5. Label facts, estimates and hypotheses separately. Never invent results.
+
+`CLAUDE.md` points here.
